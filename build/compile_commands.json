@@ -1,0 +1,32 @@
+[
+{
+  "directory": "E:/project_lightyear_n64/build",
+  "command": "\"E:\\ARM GNU MINGW i686-AARCH64-NONE-ELF\\bin\\aarch64-none-elf-gcc.exe\"   -mcpu=cortex-a72 -o CMakeFiles\\kernel8.elf.dir\\boot.S.obj -c E:\\project_lightyear_n64\\boot.S",
+  "file": "E:/project_lightyear_n64/boot.S",
+  "output": "CMakeFiles/kernel8.elf.dir/boot.S.obj"
+},
+{
+  "directory": "E:/project_lightyear_n64/build",
+  "command": "\"E:\\ARM GNU MINGW i686-AARCH64-NONE-ELF\\bin\\aarch64-none-elf-gcc.exe\"   -mcpu=cortex-a72 -ffreestanding -nostdlib -nostartfiles -O2 -o CMakeFiles\\kernel8.elf.dir\\main.c.obj -c E:\\project_lightyear_n64\\main.c",
+  "file": "E:/project_lightyear_n64/main.c",
+  "output": "CMakeFiles/kernel8.elf.dir/main.c.obj"
+},
+{
+  "directory": "E:/project_lightyear_n64/build",
+  "command": "\"E:\\ARM GNU MINGW i686-AARCH64-NONE-ELF\\bin\\aarch64-none-elf-gcc.exe\"   -mcpu=cortex-a72 -ffreestanding -nostdlib -nostartfiles -O2 -o CMakeFiles\\kernel8.elf.dir\\framebuffer.c.obj -c E:\\project_lightyear_n64\\framebuffer.c",
+  "file": "E:/project_lightyear_n64/framebuffer.c",
+  "output": "CMakeFiles/kernel8.elf.dir/framebuffer.c.obj"
+},
+{
+  "directory": "E:/project_lightyear_n64/build",
+  "command": "\"E:\\ARM GNU MINGW i686-AARCH64-NONE-ELF\\bin\\aarch64-none-elf-gcc.exe\"   -mcpu=cortex-a72 -ffreestanding -nostdlib -nostartfiles -O2 -o CMakeFiles\\kernel8.elf.dir\\graphics.c.obj -c E:\\project_lightyear_n64\\graphics.c",
+  "file": "E:/project_lightyear_n64/graphics.c",
+  "output": "CMakeFiles/kernel8.elf.dir/graphics.c.obj"
+},
+{
+  "directory": "E:/project_lightyear_n64/build",
+  "command": "\"E:\\ARM GNU MINGW i686-AARCH64-NONE-ELF\\bin\\aarch64-none-elf-gcc.exe\"   -mcpu=cortex-a72 -ffreestanding -nostdlib -nostartfiles -O2 -o CMakeFiles\\kernel8.elf.dir\\timer.c.obj -c E:\\project_lightyear_n64\\timer.c",
+  "file": "E:/project_lightyear_n64/timer.c",
+  "output": "CMakeFiles/kernel8.elf.dir/timer.c.obj"
+}
+]
